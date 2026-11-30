@@ -39,7 +39,8 @@ syntax:
 ui:
   indent-guide:
     background: "#434c5e"
-    active-background: "#616E88"
+    active:
+      background: "#616E88"
   highlight:
     line:
       background: "#434c5e"
