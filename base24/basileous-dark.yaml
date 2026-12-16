@@ -1,0 +1,32 @@
+system: "base24"
+name: "Basileous Dark"
+author: "Vasil Vasilev (https://github.com/afterdamage)"
+description: "Oxblood stain with blood-red accents, https://basileous.com"
+variant: "dark"
+# Palette from the Basileous specification: https://basileous.com/spec/
+# Source of truth: https://github.com/basileoustheme/basileous-palette
+palette:
+  base00: "#150c0d" # Stain (background)
+  base01: "#1e1214" # Panel (cards, popups, status bars)
+  base02: "#3f1820" # Oxblood (selection)
+  base03: "#958a8c" # Muted (comments)
+  base04: "#d4cacc" # Soft text
+  base05: "#eee6e8" # Text (foreground)
+  base06: "#eee6e8" # Text
+  base07: "#ffffff" # Bright foreground
+  base08: "#ff4d6d" # Blood (red)
+  base09: "#ff8a4c" # Ember (orange)
+  base0A: "#ffd166" # Gold (yellow)
+  base0B: "#a6f26b" # Absinthe (green)
+  base0C: "#4de8e0" # Glacier (cyan)
+  base0D: "#6cb6ff" # Sapphire (blue)
+  base0E: "#ff6ac1" # Rose (magenta)
+  base0F: "#b48cff" # Amethyst (purple)
+  base10: "#100a0b" # Dark (darker background)
+  base11: "#0b0708" # Darker (darkest background)
+  base12: "#ff7a92" # Bright red
+  base13: "#ffdc8c" # Bright yellow
+  base14: "#bcf590" # Bright green
+  base15: "#7aeee8" # Bright cyan
+  base16: "#b48cff" # Bright blue (Amethyst)
+  base17: "#ff8fd0" # Bright magenta
