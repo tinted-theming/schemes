@@ -1,0 +1,32 @@
+system: "base24"
+name: "Basileous Light"
+author: "Vasil Vasilev (https://github.com/afterdamage)"
+description: "Stained cream with blood-red accents, https://basileous.com"
+variant: "light"
+# Palette from the Basileous specification: https://basileous.com/spec/
+# Source of truth: https://github.com/basileoustheme/basileous-palette
+palette:
+  base00: "#f8f3f3" # Stained cream (background)
+  base01: "#efe7e8" # Dark (sidebars, status bars)
+  base02: "#f2d0d6" # Oxblood (selection)
+  base03: "#6f6466" # Muted (comments)
+  base04: "#3d3133" # Soft text
+  base05: "#1c1415" # Text (foreground)
+  base06: "#1c1415" # Text
+  base07: "#000000" # Bright foreground
+  base08: "#d6234a" # Blood (red)
+  base09: "#b84a0a" # Ember (orange)
+  base0A: "#946500" # Gold (yellow)
+  base0B: "#3f7d08" # Absinthe (green)
+  base0C: "#087a75" # Glacier (cyan)
+  base0D: "#1c66cc" # Sapphire (blue)
+  base0E: "#c2288a" # Rose (magenta)
+  base0F: "#7c4ddb" # Amethyst (purple)
+  base10: "#efe7e8" # Dark (darker background)
+  base11: "#e5dbdc" # Darker (darkest background)
+  base12: "#b01a3c" # Bright red
+  base13: "#7a5300" # Bright yellow
+  base14: "#336806" # Bright green
+  base15: "#066461" # Bright cyan
+  base16: "#7c4ddb" # Bright blue (Amethyst)
+  base17: "#a01f72" # Bright magenta
